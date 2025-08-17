@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners -->
+  <!--    <meta name="description" content="PianoCoRe: A large-scale, unified, and refined piano MIDI dataset for expressive performance modeling.">-->
+  <!--    <meta property="og:title" content="PianoCoRe: Combined and Refined Piano MIDI Dataset"/>-->
+  <!--    <meta property="og:description" content="A new large-scale dataset of over 250,000 piano performances, cleaned and aligned to scores using novel methods for quality assessment and alignment refinement."/>-->
+  <!--  <meta property="og:url" content="URL_OF_YOUR_WEBSITE"/>-->
+  <!--  <meta property="og:image" content="static/images/pianocore_banner.png" />-->
+  <!--  <meta property="og:image:width" content="1200"/>-->
+  <!--  <meta property="og:image:height" content="630"/>-->
+
+  <!--  <meta name="twitter:title" content="PianoCoRe: Combined and Refined Piano MIDI Dataset">-->
+  <!--  <meta name="twitter:description" content="A new large-scale dataset of over 250,000 piano performances, cleaned and aligned to scores using novel methods for quality assessment and alignment refinement.">-->
+  <!--  <meta name="twitter:image" content="static/images/pianocore_banner.png">-->
+  <!--  <meta name="twitter:card" content="summary_large_image">-->
+
+  <!--  <meta name="keywords" content="symbolic music, MIDI, piano performance, dataset, music information retrieval, score alignment">-->
+  <!--  <meta name="viewport" content="width=device-width, initial-scale=1">-->
+
+  <title>PianoCoRe: Combined and Refined Piano MIDI Dataset</title>
+  <!--  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">-->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link href="static/css/bulma.min.css" rel="stylesheet">
+  <link href="static/css/bulma-carousel.min.css" rel="stylesheet">
+  <link href="static/css/bulma-slider.min.css" rel="stylesheet">
+  <link href="static/css/fontawesome.all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"
+        rel="stylesheet">
+  <link href="static/css/index.css" rel="stylesheet">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">PianoCoRe: Combined and Refined Piano MIDI Dataset</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">Anonymous Authors</span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">Anonymous Submission</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a class="external-link button is-normal is-rounded is-dark"
+                   href="https://storage.yandexcloud.net/pianocore/metadata_demo.csv"
+                   target="_blank">
+                  <span class="icon">
+                    <i class="fas fa-file-csv"></i>
+                  </span>
+                  <span>Metadata (demo)</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a class="external-link button is-normal is-rounded is-dark"
+                   href="https://storage.yandexcloud.net/pianocore/PianoCoRe-demo.tar.gz"
+                   target="_blank">
+                  <span class="icon">
+                    <i class="fas fa-file-archive"></i>
+                  </span>
+                  <span>Dataset (.tar.gz)</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a class="external-link button is-normal is-rounded is-dark"
+                   href="https://drive.google.com/drive/folders/1fq9HHImaalUFeZF9EUFhWhumkOsVWhFT?usp=sharing"
+                   target="_blank">
+                  <span class="icon">
+                    <i class="fab fa-google-drive"></i>
+                  </span>
+                  <span>Dataset (alt. link)</span>
+                </a>
+              </span>
+              <!-- GitHub link -->
+              <span class="link-block">
+                <a class="external-link button is-normal is-rounded is-dark"
+                   href="https://github.com/pianocore/RAScoP-demo"
+                   target="_blank">
+                  <span class="icon">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code (RAScoP)</span>
+                </a>
+              </span>
+
+              <div class="content has-text-justified">
+                </br>
+                <p>
+                  We provide the resources to enable reproducibility of our work. The links above contain a demo version
+                  of the final PianoCoRe dataset, as well as the source code for our RAScoP refinement pipeline.
+                </p>
+                <p class="has-text-danger-dark has-text-weight-bold">
+                  <i>
+                    Note: The dataset is only provided for the review process and is not available for distribution or
+                    use. The metadata inside the .tar.gz file includes information on all performances and 6,008 musical
+                    pieces. However, to reduce the file size (from 7GB to 700MB) for the review process, the dataset is
+                    limited to a representative set of up to four performances of each piece from each data source. The
+                    unarchived demo dataset takes around 1.7GB of disk space.
+                  </i>
+                </p>
+                <p>
+                  The full dataset will be released upon final publication. The data will be archived and distributed on
+                  HuggingFace/Zenodo under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative
+                  Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</a> license to align
+                  with the licenses used for the source datasets.
+                </p>
+                <p>
+                  The code release will include a documented RAScoP pipeline and a MIDI quality classifier.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Teaser-->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <!-- Main project image -->
+      <img alt="Overview of the data matching process." src="static/images/data-matching.png"/>
+      <h2 class="subtitle has-text-centered">
+        <b>PianoCoRe</b> is a new large-scale dataset of over 250,000 piano performance MIDI unified from five major
+        corpora.
+      </h2>
+    </div>
+  </div>
+</section>
+<!-- End teaser-->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Symbolic music datasets with matched scores and performances are essential for a range of Music Information
+            Retrieval (MIR) tasks. Yet, existing resources suffer from significant limitations: they often cover a
+            narrow range of composers, lack performance variety, omit precise note-level alignments, or use inconsistent
+            naming formats. We present <b>PianoCoRe</b>, a large-scale piano dataset that combines and refines major
+            open-source piano corpora into a unified collection of scores and performances. The dataset contains 253,633
+            performances of 6,008 pieces written by 624 composers, totaling over 22,000 hours of performed music. Our
+            methodological contributions are: (1) a MIDI quality classifier to identify and remove low-quality
+            transcriptions, and (2) <b>RAScoP</b>, a novel pipeline that refines raw note alignments by correcting
+            temporal errors and interpolating missing notes. PianoCoRe is released in tiered subsets (C, B, A, and A*)
+            tailored for different applications, from large-scale pre-training to expressive performance rendering with
+            precise note alignments. <b>PianoCore-A</b>, the note-aligned subset, is the largest available score-aligned
+            performance MIDI dataset, containing 160,207 performances aligned to 1,697 musical scores. Experimental
+            validation shows the effectiveness of our processing pipeline and improved out-of-domain generalization of
+            the performance rendering model trained on a complete aligned dataset. PianoCoRe provides a robust,
+            ready-to-use foundation for the next generation of expressive piano performance modeling.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Image carousel of key results -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Key Contributions</h2>
+      <div class="carousel results-carousel" id="results-carousel">
+        <div class="item">
+          <img alt="Comparison of major piano MIDI datasets and PianoCoRe dataset." src="static/images/datasets.png"/>
+          <h2 class="subtitle has-text-centered">
+            <b>Dataset Statistics:</b>
+            PianoCoRe dataset and its tiers compared with major piano MIDI datasets.
+          </h2>
+        </div>
+        <div class="item">
+          <img alt="Statistical overview of the PianoCoRe dataset" src="static/images/stats-composer.png"/>
+          <h2 class="subtitle has-text-centered">
+            <b>Composer and Performance Statistics:</b>
+            PianoCoRe provides broad composer coverage and unprecedented performance density, with many pieces having
+            dozens of different interpretations.
+          </h2>
+        </div>
+        <div class="item">
+          <img alt="Examples of real-world alignment errors" src="static/images/RAScoP.png"/>
+          <h2 class="subtitle has-text-centered">
+            <b>RAScoP:</b> Our novel refinement pipeline significantly reduces temporal noise and stabilizes the tempo
+            distribution, creating a cleaner dataset.
+          </h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End image carousel -->
+
+<!--BibTex citation -->
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{anonymous2025pianocore,
+  author    = {Anonymous Authors},
+  title     = {PianoCoRe: Combined and Refined Piano {MIDI} Dataset},
+  journal   = {Anonymous Submission},
+  year      = {2025},
+}</code></pre>
+  </div>
+</section>
+<!--End BibTex citation -->
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                                             target="_blank">Academic Project Page Template</a> which was adopted from
+            the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
