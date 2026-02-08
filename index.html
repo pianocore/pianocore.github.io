@@ -58,12 +58,12 @@
             <div class="publication-links">
               <span class="link-block">
                 <a class="external-link button is-normal is-rounded is-dark"
-                   href="https://storage.yandexcloud.net/pianocore/metadata_demo.csv"
+                   href="https://storage.yandexcloud.net/pianocore/metadata.csv"
                    target="_blank">
                   <span class="icon">
                     <i class="fas fa-file-csv"></i>
                   </span>
-                  <span>Metadata (demo)</span>
+                  <span>Metadata (all)</span>
                 </a>
               </span>
               <span class="link-block">
@@ -73,17 +73,7 @@
                   <span class="icon">
                     <i class="fas fa-file-archive"></i>
                   </span>
-                  <span>Dataset (.tar.gz)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark"
-                   href="https://drive.google.com/drive/folders/1fq9HHImaalUFeZF9EUFhWhumkOsVWhFT?usp=sharing"
-                   target="_blank">
-                  <span class="icon">
-                    <i class="fab fa-google-drive"></i>
-                  </span>
-                  <span>Dataset (alt. link)</span>
+                  <span>Demo Dataset (.tar.gz)</span>
                 </a>
               </span>
               <!-- GitHub link -->
@@ -99,7 +89,19 @@
               </span>
 
               <div class="content has-text-justified">
-                </br>
+                <br>
+                <p class="has-text-weight-bold">
+                  <i>
+                    Revision Update (v0.2): The dataset was cleaned of works not in the public domain in the EU. The
+                    links above follow to the updated versions of data: a separate link to the complete metadata and
+                    the demo dataset.
+                    <br><br>
+                    Since the dataset now includes raw alignments stored in .txt format, it takes up much more disk
+                    space. We will likely use a more compact format, such as .npy, to store these alignments in the
+                    final dataset. In that case, we will also provide a script to unpack the files into a human-readable
+                    format. Another option will be to archive and publish the MIDI data and alignments separately.
+                  </i>
+                </p>
                 <p>
                   We provide the resources to enable reproducibility of our work. The links above contain a demo version
                   of the final PianoCoRe dataset, as well as the source code for our RAScoP refinement pipeline.
@@ -107,10 +109,10 @@
                 <p class="has-text-danger-dark has-text-weight-bold">
                   <i>
                     Note: The dataset is only provided for the review process and is not available for distribution or
-                    use. The metadata inside the .tar.gz file includes information on all performances and 6,008 musical
-                    pieces. However, to reduce the file size (from 7GB to 700MB) for the review process, the dataset is
-                    limited to a representative set of up to four performances of each piece from each data source. The
-                    unarchived demo dataset takes around 1.7GB of disk space.
+                    use. The separate metadata link includes information on all performances and 5,625 musical pieces.
+                    However, to reduce the size of the archive (from 15GB to 1.1GB) for the review process, the dataset
+                    is limited to a representative set of up to four performances of each piece from each data source.
+                    The unarchived demo dataset takes around 3.3GB of disk space.
                   </i>
                 </p>
                 <p>
@@ -138,8 +140,7 @@
       <!-- Main project image -->
       <img alt="Overview of the data matching process." src="static/images/data-matching.png"/>
       <h2 class="subtitle has-text-centered">
-        <b>PianoCoRe</b> is a new large-scale dataset of over 250,000 piano performance MIDI unified from five major
-        corpora.
+        <b>PianoCoRe</b> is a new large-scale dataset of 250,046 piano performance MIDI unified from five major corpora.
       </h2>
     </div>
   </div>
@@ -154,21 +155,22 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Symbolic music datasets with matched scores and performances are essential for a range of Music Information
-            Retrieval (MIR) tasks. Yet, existing resources suffer from significant limitations: they often cover a
-            narrow range of composers, lack performance variety, omit precise note-level alignments, or use inconsistent
-            naming formats. We present <b>PianoCoRe</b>, a large-scale piano dataset that combines and refines major
-            open-source piano corpora into a unified collection of scores and performances. The dataset contains 253,633
-            performances of 6,008 pieces written by 624 composers, totaling over 22,000 hours of performed music. Our
-            methodological contributions are: (1) a MIDI quality classifier to identify and remove low-quality
-            transcriptions, and (2) <b>RAScoP</b>, a novel pipeline that refines raw note alignments by correcting
-            temporal errors and interpolating missing notes. PianoCoRe is released in tiered subsets (C, B, A, and A*)
-            tailored for different applications, from large-scale pre-training to expressive performance rendering with
-            precise note alignments. <b>PianoCore-A</b>, the note-aligned subset, is the largest available score-aligned
-            performance MIDI dataset, containing 160,207 performances aligned to 1,697 musical scores. Experimental
-            validation shows the effectiveness of our processing pipeline and improved out-of-domain generalization of
-            the performance rendering model trained on a complete aligned dataset. PianoCoRe provides a robust,
-            ready-to-use foundation for the next generation of expressive piano performance modeling.
+            Symbolic music datasets with matched scores and performances are essential for many Music Information
+            Retrieval (MIR) tasks. Yet, existing resources often cover a narrow range of composers, lack performance
+            variety, omit note-level alignments, or use inconsistent naming formats. We present <b>PianoCoRe</b> a
+            large-scale piano MIDI dataset that combines and refines major open-source piano corpora into a unified
+            collection. The dataset contains 250,046 performances of 5,625 pieces written by 483 composers, totaling
+            21,763 hours of performed music. PianoCoRe is released in tiered subsets to support different applications:
+            from large-scale analysis and pre-training (<b>PianoCoRe-C</b> and deduplicated <b>PianoCoRe-B</b>) to
+            expressive performance modeling with note-level score alignment (<b>PianoCoRe-A/A*</b>). The note-aligned
+            subset, <b>PianoCoRe-A</b>, provides the largest open-source collection of 157,199 performances aligned to
+            1,591 scores. Apart from the dataset, our contributions include: (1) a MIDI quality classifier for detecting
+            corrupted and score-like transcriptions, and (2) RAScoP, an alignment refinement pipeline that corrects
+            temporal errors and interpolates missing notes. Evaluation shows that the refinement pipeline reduces
+            alignment errors and temporal noise. Moreover, an expressive performance rendering model trained on
+            PianoCoRe demonstrates improved robustness to unseen pieces compared to models trained on raw or smaller
+            datasets. PianoCoRe provides a ready-to-use foundation for the next generation of expressive piano
+            performance research.
           </p>
         </div>
       </div>
@@ -215,11 +217,11 @@
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@article{anonymous2025pianocore,
+    <pre><code>@article{anonymous2026pianocore,
   author    = {Anonymous Authors},
-  title     = {PianoCoRe: Combined and Refined Piano {MIDI} Dataset},
+  title     = {{PianoCoRe}: Combined and Refined Piano {MIDI} Dataset},
   journal   = {Anonymous Submission},
-  year      = {2025},
+  year      = {2026},
 }</code></pre>
   </div>
 </section>
